@@ -1,16 +1,68 @@
-# React + Vite
+# Sana Parvin — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website built with React and Vite. Features animated sections, interactive 3D backgrounds, and a clean dark UI.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| Layer | Libraries / Tools |
+|---|---|
+| Framework | React 19, Vite 8 |
+| Styling | Tailwind CSS 3, PostCSS |
+| Animation | Framer Motion, GSAP |
+| 3D / Canvas | Three.js |
+| Linting | ESLint 9 |
 
-## React Compiler
+## Project Structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```
+src/
+├── assets/          # Profile photo, resume PDF
+├── components/
+│   ├── Navbar.jsx
+│   ├── Hero.jsx         # Animated intro with LiquidEther background
+│   ├── About.jsx
+│   ├── Skills.jsx       # Skills grid with SpotlightCard hover effect
+│   ├── Projects.jsx
+│   ├── Experience.jsx   # Timeline view
+│   ├── Contact.jsx      # Email / LinkedIn / GitHub cards
+│   ├── Footer.jsx
+│   ├── LiquidEther.jsx  # Three.js fluid background
+│   └── SpotlightCard.jsx
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+public/
+├── favicon.svg
+├── favicon.png
+└── icons.svg
+```
 
-## Expanding the ESLint configuration
+## Sections
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Hero** — Name, title, short bio, resume download, animated fluid background
+- **About** — Personal summary, location, role, company, focus areas
+- **Skills** — Frontend (Flutter, React, HTML, CSS, JS, SCSS, Bootstrap), Backend (Python), CMS (Strapi, WordPress), APIs, Tools (GitHub, GitLab, Postman, Figma, Storybook)
+- **Projects** — Crochet Diary (Flutter), Portfolio (React/Vite/Tailwind), To Do App (Flutter)
+- **Experience** — Timeline from Jun 2023 to present across Tarento Technologies and Safetech Global WLL
+- **Contact** — Email, LinkedIn, GitHub
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+| Script | Description |
+|---|---|
+| `npm run dev` | Start dev server |
+| `npm run build` | Production build |
+| `npm run preview` | Preview production build |
+| `npm run lint` | Run ESLint |
+
+## Contact
+
+- Email: [sanaparveenin@gmail.com](mailto:sanaparveenin@gmail.com)
+- LinkedIn: [sana-parvin-tv](https://www.linkedin.com/in/sana-parvin-tv/)
+- GitHub: [sanaparvin](https://github.com/sanaparvin)
